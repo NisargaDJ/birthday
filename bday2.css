@@ -1,0 +1,119 @@
+
+body{
+    margin:0;
+    padding:0;
+    background:#ffd6e7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+
+.container{
+    text-align:center;
+    
+}
+
+h1{
+    color:#ff4081;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+#yesBtn{
+    background:#ff4081;
+    color:white;
+}
+
+#noBtn{
+    
+    background:white;
+}
+
+#cakePage{
+    display:none;
+    text-align:center;
+    margin-top:40px;
+}
+
+.cake{
+    position:relative;
+    display:inline-block;
+}
+
+.cakeImg{
+    width:300px;
+}
+
+/* Candle PNG */
+#candle{
+    position:absolute;
+
+    width:5px;
+
+    top:140px;      /* Adjust if needed */
+    left:150px;
+}
+
+
+/* Flame */
+#flame{
+
+    position:absolute;
+
+    width:10px;
+    height:16px;
+
+    background:orange;
+
+    border-radius:50% 50% 40% 40%;
+
+    top:125px;
+    left:148px;
+
+    animation:flicker .25s infinite alternate;
+
+    transition:1s;
+}
+
+@keyframes flicker{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.2);
+    }
+
+}
+#wishMsg{
+    color:#ff4081;
+    font-size:22px;
+    margin-top:20px;
+}
+
+#surpriseBtn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff4081;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    display:none;
+}
+
+#surpriseBtn:hover{
+    transform:scale(1.05);
+}
+

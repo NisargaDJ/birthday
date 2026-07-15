@@ -1,0 +1,231 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+
+    background:#ffd6e7;
+
+    font-family:Arial,sans-serif;
+
+    overflow-y:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:40px 0;
+
+}
+/* ========================= */
+/* FIRST SCREEN */
+/* ========================= */
+
+#firstScreen{
+
+    position:absolute;
+
+    text-align:center;
+
+    animation:fadeIn 2s;
+
+}
+
+#specialImg{
+
+    width:280px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    animation:zoom 2s infinite alternate;
+
+}
+
+#firstScreen h1{
+
+    color:#ff3f82;
+
+    margin-top:20px;
+
+}
+
+#firstScreen p{
+
+    margin-top:15px;
+
+    font-size:24px;
+
+    color:#555;
+
+}
+
+/* ========================= */
+/* LETTER */
+/* ========================= */
+
+#letterCard{
+
+    display:none;
+
+    width:750px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    animation:letterOpen 1.5s;
+
+    margin:40px 0;
+
+}
+
+#letterCard h1{
+
+    text-align:center;
+
+    color:#ff3f82;
+
+    margin-bottom:30px;
+
+    font-size:40px;
+
+}
+
+#typedText{
+
+    font-size:24px;
+
+    line-height:42px;
+
+    color:#444;
+
+    white-space:pre-wrap;
+
+}
+
+/* ========================= */
+/* HEARTS */
+/* ========================= */
+
+#hearts{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+    pointer-events:none;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    color:#ff4081;
+
+    animation:float 6s linear infinite;
+
+}
+
+/* ========================= */
+/* ANIMATIONS */
+/* ========================= */
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(100vh);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120px);
+
+        opacity:0;
+
+    }
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes letterOpen{
+
+    from{
+
+        transform:scale(.3);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
